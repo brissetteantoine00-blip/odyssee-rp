@@ -1,0 +1,295 @@
+{
+  "schema": 2,
+  "id": "739e3484dad94a0b",
+  "name": "Odyssée",
+  "version": "1.0.0",
+  "changelog": "",
+  "publishedAt": "2026-12-07T20:02:35.216Z",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "publishedAt": "2026-12-07T20:02:35.216Z",
+      "changelog": ""
+    }
+  ],
+  "launch": {
+    "type": "neoforge",
+    "minecraft": "1.21.1",
+    "loaderVersion": "21.1.268"
+  },
+  "strictDirs": [
+    "mods"
+  ],
+  "initialOnly": [],
+  "mods": [
+    {
+      "file": "create-1.21.1-6.0.10.jar",
+      "name": "create-1.21.1-6.0.10",
+      "description": ""
+    },
+    {
+      "file": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "name": "create-aeronautics-bundled-1.21.1-1.3.3",
+      "description": ""
+    },
+    {
+      "file": "create_expeditions-0.9.2.jar",
+      "name": "create_expeditions-0.9.2",
+      "description": ""
+    },
+    {
+      "file": "create_flight_control-neoforge-0.8.5.jar",
+      "name": "create_flight_control-neoforge-0.8.5",
+      "description": ""
+    },
+    {
+      "file": "dashpanels-2.1+neoforge1.21.1.jar",
+      "name": "dashpanels-2.1+neoforge1.21.1",
+      "description": ""
+    },
+    {
+      "file": "dashpanelsextra-1.4.1.jar",
+      "name": "dashpanelsextra-1.4.1",
+      "description": ""
+    },
+    {
+      "file": "dashpanels_expanded-2.0.1.jar",
+      "name": "dashpanels_expanded-2.0.1",
+      "description": ""
+    },
+    {
+      "file": "Essential_1-5-2-1_neoforge_1-21-1.jar",
+      "name": "Essential_1-5-2-1_neoforge_1-21-1",
+      "description": ""
+    },
+    {
+      "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "name": "geckolib-neoforge-1.21.1-4.9.6",
+      "description": ""
+    },
+    {
+      "file": "sable-neoforge-1.21.1-2.0.6.jar",
+      "name": "sable-neoforge-1.21.1-2.0.6",
+      "description": ""
+    },
+    {
+      "file": "world_dimension_nexus-neoforge-1.21.1-0.11.0.jar",
+      "name": "world_dimension_nexus-neoforge-1.21.1-0.11.0",
+      "description": ""
+    }
+  ],
+  "server": null,
+  "totalSize": 137457425,
+  "files": [
+    {
+      "path": ".sable/natives/sable_rapier_x86_64_windows.dll",
+      "size": 1658368,
+      "sha256": "51a06dc79fcb77de72c104ad582a63299515e1565200a9fa2bd3e3ff1609305b"
+    },
+    {
+      "path": "config/aeronautics-client.toml",
+      "size": 97,
+      "sha256": "27ff265934c173ba8a925505f3a1423bbe20cd5adbf8410bb6c921e318b62e6a"
+    },
+    {
+      "path": "config/aeronautics-server.toml",
+      "size": 3066,
+      "sha256": "a9302b0253e494e7d80f0a2785bf4514b0b67da85796437ca032482db62be514"
+    },
+    {
+      "path": "config/create_expeditions-client.toml",
+      "size": 292,
+      "sha256": "6a6380326edfe3d2ea92c38ba2f7172263b262dbd460c9fbb3bbd9f66ecd6532"
+    },
+    {
+      "path": "config/create_expeditions-server.toml",
+      "size": 2646,
+      "sha256": "ab27df2b6be0bf8ca37714e4a147da231a58f9c9cae07dcc323ae58eeba83b8d"
+    },
+    {
+      "path": "config/create_flight_control-server.toml",
+      "size": 1452,
+      "sha256": "8cdb1679c268725396f7e7b953287dbf8bfc7ea0007d0a5dba29782f005c634e"
+    },
+    {
+      "path": "config/create-client.toml",
+      "size": 4795,
+      "sha256": "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
+    },
+    {
+      "path": "config/create-common.toml",
+      "size": 153,
+      "sha256": "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+    },
+    {
+      "path": "config/create-server.toml",
+      "size": 16890,
+      "sha256": "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+    },
+    {
+      "path": "config/dashpanels_expanded-common.toml",
+      "size": 116,
+      "sha256": "1c6be2066a28e33d2ce6e2543cfce75e5d093172d527f2520ef1bd999ad72c31"
+    },
+    {
+      "path": "config/dashpanels-client.toml",
+      "size": 385,
+      "sha256": "f131bf52f50719eb33ac84f8f972310ea67af8b925672d9f9ee245f31bd31e4f"
+    },
+    {
+      "path": "config/dashpanelsextra-client.toml",
+      "size": 376,
+      "sha256": "589edc053f639c4bfa563dc62f822d5ec65c2f950c8234e0bb2a2e892cf54f80"
+    },
+    {
+      "path": "config/fancytabsections-client.toml",
+      "size": 23,
+      "sha256": "ea131dd5dfb9b2853dec9332f6bae7c3d5550cc89989996ac19a6c016b751423"
+    },
+    {
+      "path": "config/flywheel-client.toml",
+      "size": 637,
+      "sha256": "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
+    },
+    {
+      "path": "config/fml.toml",
+      "size": 1550,
+      "sha256": "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
+    },
+    {
+      "path": "config/neoforge-client.toml",
+      "size": 578,
+      "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+    },
+    {
+      "path": "config/neoforge-common.toml",
+      "size": 1050,
+      "sha256": "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
+    },
+    {
+      "path": "config/neoforge-server.toml",
+      "size": 1177,
+      "sha256": "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
+    },
+    {
+      "path": "config/offroad-server.toml",
+      "size": 1167,
+      "sha256": "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
+    },
+    {
+      "path": "config/ponder-client.toml",
+      "size": 635,
+      "sha256": "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+    },
+    {
+      "path": "config/sable-client.toml",
+      "size": 924,
+      "sha256": "7915780a3c652760bc168a0505dcdceefe4c50c43f604b18c31cdcd7287016a4"
+    },
+    {
+      "path": "config/sable-common.toml",
+      "size": 2243,
+      "sha256": "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1"
+    },
+    {
+      "path": "config/sable-server.toml",
+      "size": 328,
+      "sha256": "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783"
+    },
+    {
+      "path": "config/simulated-client.toml",
+      "size": 1045,
+      "sha256": "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
+    },
+    {
+      "path": "config/simulated-server.toml",
+      "size": 7249,
+      "sha256": "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c"
+    },
+    {
+      "path": "config/world_dimension_nexus/auto_teleport.cfg",
+      "size": 1070,
+      "sha256": "2d428785705a35822994e10cfb5cbb90c04a603c84c85b3897b387fdcb401326"
+    },
+    {
+      "path": "config/world_dimension_nexus/floating_islands_generator.properties",
+      "size": 1398,
+      "sha256": "adef97efab2581d0e359a08c27300ec391ba6d88c527ebdf0c689eb5cc97dd60"
+    },
+    {
+      "path": "config/world_dimension_nexus/portal.cfg",
+      "size": 1643,
+      "sha256": "ad652b698e4feef3946ab0078a9cfe1565f4f85ef677194d7757ef20d1606945"
+    },
+    {
+      "path": "config/world_dimension_nexus/teleport.cfg",
+      "size": 716,
+      "sha256": "c5da3de325218e723b73529f034decb78cbf8bcaaa7624b3a059428a9706e36f"
+    },
+    {
+      "path": "mods/create_expeditions-0.9.2.jar",
+      "size": 1787226,
+      "sha256": "eb8c82aefa0afe57c7401d2d2c2aefdad14b03f8bf74cfe23e9874f81241f9c4"
+    },
+    {
+      "path": "mods/create_flight_control-neoforge-0.8.5.jar",
+      "size": 6099288,
+      "sha256": "d8bb4d474ae798b4fd12eb5e5e4f34e7d4b63d451a236d37516f73f194cf5cc4"
+    },
+    {
+      "path": "mods/create-1.21.1-6.0.10.jar",
+      "size": 19123767,
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "size": 33133981,
+      "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
+    },
+    {
+      "path": "mods/dashpanels_expanded-2.0.1.jar",
+      "size": 148269,
+      "sha256": "dd3bf76a83e10a42fdaec4b61cca01e3f267add4f2a8bf90338ae756eedb49a3"
+    },
+    {
+      "path": "mods/dashpanels-2.1+neoforge1.21.1.jar",
+      "size": 891155,
+      "sha256": "2598d248c4820d58c5fb7e19ddf2106960d758b6ff7c419aa4bc57e176b2540b"
+    },
+    {
+      "path": "mods/dashpanelsextra-1.4.1.jar",
+      "size": 8515568,
+      "sha256": "2862d12dd0a9a74b214df88189e4fc21092ad43b19ce348af11b3f8e44e5ba4b"
+    },
+    {
+      "path": "mods/Essential_1-5-2-1_neoforge_1-21-1.jar",
+      "size": 51488592,
+      "sha256": "827cfd0fc2d69817b4f16e8f651fb9ee6db9080cbb0e89d6882062b3e682c98c"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "size": 639024,
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee"
+    },
+    {
+      "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+      "size": 12986135,
+      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+    },
+    {
+      "path": "mods/world_dimension_nexus-neoforge-1.21.1-0.11.0.jar",
+      "size": 682193,
+      "sha256": "8a548e86e1016662b4093b9960a16e9457d3c9d7cb990d686e79974c343eb255"
+    },
+    {
+      "path": "resourcepacks/Fancier Dashpanels.zip",
+      "size": 114185,
+      "sha256": "5564227d0e5177c0357f2d45cd3497ee1f3e15318aef0724f500abdf94f5e39d"
+    },
+    {
+      "path": "resourcepacks/NostroDash1.1.zip",
+      "size": 135973,
+      "sha256": "8551f0054f2edf1bdf68c03abf09df7db124898d982b6d6f8b8f41ab4ab33bbe"
+    }
+  ]
+}
