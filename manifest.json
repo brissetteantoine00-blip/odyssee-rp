@@ -2,10 +2,15 @@
   "schema": 2,
   "id": "739e3484dad94a0b",
   "name": "Odyssée",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "changelog": "",
-  "publishedAt": "2026-12-07T20:02:35.216Z",
+  "publishedAt": "2026-12-07T20:16:25.534Z",
   "releases": [
+    {
+      "version": "1.0.1",
+      "publishedAt": "2026-12-07T20:16:25.534Z",
+      "changelog": ""
+    },
     {
       "version": "1.0.0",
       "publishedAt": "2026-12-07T20:02:35.216Z",
