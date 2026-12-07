@@ -1,8 +1,8 @@
-version: 1.0.1
+version: 1.0.2
 files:
-  - url: https://github.com/brissetteantoine00-blip/odyssee-rp/releases/download/atlas-files/f38e3faac7a4b83524a8da580a2d970e80ed0fb83455e5ab15bbda3a5ba3243d.exe
-    sha512: LUE2SucioAMtPVClKmuj2MEyvLi5j9RKLECkMMH2ubpqL6dGTHeo6FGO/X4lN6Zp3LYmSsxF7dwelskNo4/djw==
-    size: 86872278
-path: Odyssee-Launcher-ADMIN-Update-1.0.1.exe
-sha512: LUE2SucioAMtPVClKmuj2MEyvLi5j9RKLECkMMH2ubpqL6dGTHeo6FGO/X4lN6Zp3LYmSsxF7dwelskNo4/djw==
-releaseDate: '2026-12-07T20:17:28.058Z'
+  - url: https://github.com/brissetteantoine00-blip/odyssee-rp/releases/download/atlas-files/584cf96db41aff7ab97bdf262bb0479ef16af0e0a9a40a346d20e35f7f4aaec9.exe
+    sha512: zIEbSLvi4q8b1aG0oUeDlI6bxXpEtQMQcc7grJQot73UBNkyLFX0yeWfGv3XD+xx4Ufx+i4eBiQjLIO/vGaIpw==
+    size: 86872813
+path: Odyssee-Launcher-ADMIN-Update-1.0.2.exe
+sha512: zIEbSLvi4q8b1aG0oUeDlI6bxXpEtQMQcc7grJQot73UBNkyLFX0yeWfGv3XD+xx4Ufx+i4eBiQjLIO/vGaIpw==
+releaseDate: '2026-12-07T20:39:13.184Z'

@@ -1,11 +1,11 @@
 {
   "launcher": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "required": true,
-    "publishedAt": "2026-12-07T20:36:10.839Z"
+    "publishedAt": "2026-12-07T20:40:20.960Z"
   },
   "appearance": {
-    "id": "mxdqhorv678e88",
+    "id": "mxdqii8w7dbf8b",
     "layout": {
       "brand": {
         "x": 52.1,
@@ -127,6 +127,6 @@
       "launcherName": "Incipit Launcher",
       "windowTitle": "INCIPIT"
     },
-    "publishedAt": "2026-12-07T20:39:42.763Z"
+    "publishedAt": "2026-12-07T20:40:20.960Z"
   }
 }
