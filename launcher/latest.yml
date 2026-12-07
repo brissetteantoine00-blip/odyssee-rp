@@ -1,0 +1,8 @@
+version: 1.0.1
+files:
+  - url: https://github.com/brissetteantoine00-blip/odyssee-rp/releases/download/atlas-files/5090331c2ef968b3f959345f0de875f535ad1abc0db4865e41f4ed42bef08034.exe
+    sha512: XwRh1H6Cj5crd96CXO871uFDuYGrXqUpN2NXDqEkk6qunhFc2ReP0w6gQnreUOq4ja4RvCFtlTICVwYdEPWifA==
+    size: 86809480
+path: Odyssee-Launcher-Setup-1.0.1.exe
+sha512: XwRh1H6Cj5crd96CXO871uFDuYGrXqUpN2NXDqEkk6qunhFc2ReP0w6gQnreUOq4ja4RvCFtlTICVwYdEPWifA==
+releaseDate: '2026-12-07T20:16:36.006Z'

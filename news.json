@@ -2,10 +2,10 @@
   "launcher": {
     "version": "1.0.1",
     "required": true,
-    "publishedAt": "2026-12-07T20:25:05.409Z"
+    "publishedAt": "2026-12-07T20:30:29.477Z"
   },
   "appearance": {
-    "id": "mxdq2nfsa44809",
+    "id": "mxdq5tuu00cba2",
     "layout": {},
     "theme": {
       "accent": "#46d4ff",
@@ -15,6 +15,6 @@
       "dim": 100
     },
     "texts": {},
-    "publishedAt": "2026-12-07T20:28:01.192Z"
+    "publishedAt": "2026-12-07T20:30:29.478Z"
   }
 }
