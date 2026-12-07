@@ -1,0 +1,14 @@
+{
+  "name": "Serveur",
+  "ip": "",
+  "port": 25565,
+  "online": false,
+  "players": 0,
+  "max": 0,
+  "motd": "",
+  "version": null,
+  "sample": [],
+  "checkedAt": 1796674976725,
+  "source": "",
+  "history": []
+}
