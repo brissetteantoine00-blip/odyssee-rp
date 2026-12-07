@@ -1,1 +1,14 @@
-{}
+{
+  "launcher": {
+    "version": "1.0.1",
+    "required": true,
+    "publishedAt": "2026-12-07T20:25:05.409Z"
+  },
+  "appearance": {
+    "id": "mxdpz8mx15408e",
+    "layout": {},
+    "theme": {},
+    "texts": {},
+    "publishedAt": "2026-12-07T20:25:22.041Z"
+  }
+}
