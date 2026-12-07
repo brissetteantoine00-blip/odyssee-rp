@@ -1,0 +1,9 @@
+[jumpEffects]
+	#How strong the screen shake is during a jump. 1.0 = full, 0.5 = half, 0.0 = off.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	shakeStrength = 1.0
+	#How bright the jump's flashes are. 1.0 = full, 0.5 = half, 0.0 = off.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	flashStrength = 1.0
